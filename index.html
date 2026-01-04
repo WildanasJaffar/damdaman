@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dam Daman Tradisional</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 flex items-center justify-center min-h-screen">
+
+<div class="bg-white p-6 rounded shadow w-[520px]">
+  <h1 class="text-xl font-bold mb-4 text-center">Dam Daman Tradisional</h1>
+
+  <svg id="board" viewBox="0 0 600 900" class="w-full border rounded"></svg>
+
+  <p id="info" class="text-center mt-3 text-sm text-gray-600">
+    <span id="turn">Merah</span>
+  </p>
+</div>
+<script src="./js/mcts.js"></script>
+<script src="./js/board.js"></script>
+<script src="./js/state.js"></script>
+<script src="./js/render.js"></script>
+<script src="./js/input.js"></script>
+<script src="./js/rules.js"></script>
+<script src="./js/experiment.js"></script>
+<script>
+draw()
+// runExperiment(5, 'A', 'C', 400)
+</script>
+
+</body>
+</html>
